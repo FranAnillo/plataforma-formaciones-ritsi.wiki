@@ -16,7 +16,7 @@
 2.  **Clona tu Fork**
     Clona el repositorio a tu máquina local:
     ```bash
-    git clone https://github.com/tu-usuario/plataforma-ritsi.git
+    git clone https://github.com/FranAnillo/plataforma-formaciones-ritsi.git
     cd plataforma-ritsi
     ```
 
