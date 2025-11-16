@@ -12,3 +12,4 @@ Para facilitar la consulta, hemos organizado la documentación en varias seccion
 *   **[Arquitectura de la Aplicación](./Application-Architecture)**: Descubre las tecnologías y la estructura del proyecto.
 *   **[Características Detalladas](./Features)**: Explora en profundidad todas las funcionalidades de la plataforma.
 *   **[Scripts de Utilidad](./Utility-Scripts)**: Conoce las herramientas de línea de comandos disponibles.
+*   **[Cómo contribuir al proyecto](./Contributing)**: Guía para colaborar en el proyecto.
