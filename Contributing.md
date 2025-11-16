@@ -4,8 +4,8 @@
 
 ## ¿Cómo puedo ayudar?
 
-*   **Reportando Errores:** Si encuentras un bug, por favor, crea un [Issue](https://github.com/tu-usuario/tu-repositorio/issues) detallando el problema, los pasos para reproducirlo y la versión que estás utilizando.
-*   **Sugiriendo Mejoras:** ¿Tienes una idea para una nueva funcionalidad? ¡Nos encantaría escucharla! Abre un [Issue](https://github.com/tu-usuario/tu-repositorio/issues) y descríbela.
+*   **Reportando Errores:** Si encuentras un bug, por favor, crea un [Issue](https://github.com/FranAnillo/plataforma-formaciones-ritsi/issues) detallando el problema, los pasos para reproducirlo y la versión que estás utilizando.
+*   **Sugiriendo Mejoras:** ¿Tienes una idea para una nueva funcionalidad? ¡Nos encantaría escucharla! Abre un [Issue](https://github.com/FranAnillo/plataforma-formaciones-ritsi/issues) y descríbela.
 *   **Escribiendo Código:** Si quieres solucionar un bug o implementar una nueva característica, sigue los pasos que se detallan a continuación.
 
 ## Proceso de Contribución de Código
