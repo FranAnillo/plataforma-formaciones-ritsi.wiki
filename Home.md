@@ -9,6 +9,7 @@ El propósito de esta plataforma es centralizar y estandarizar la formación de 
 Para facilitar la consulta, hemos organizado la documentación en varias secciones:
 
 *   **[Guía de Inicio Rápido](./Getting-Started)**: Aprende a instalar y ejecutar el proyecto en tu entorno local.
+*   **[Guía de Inicio Rápido en Windows](./Guía-Completa-de-Instalación-en-Windows)**: Aprende a instalar y ejecutar el proyecto en tu entorno local si usas Windows.
 *   **[Arquitectura de la Aplicación](./Application-Architecture)**: Descubre las tecnologías y la estructura del proyecto.
 *   **[Características Detalladas](./Features)**: Explora en profundidad todas las funcionalidades de la plataforma.
 *   **[Scripts de Utilidad](./Utility-Scripts)**: Conoce las herramientas de línea de comandos disponibles.
