@@ -166,7 +166,7 @@ Estructura:
       </span><span>-</span><span> </span><span>mongo_data:/data/db</span><span>
 
   </span><span>backend:</span><span>
-    </span><span>image:</span><span> </span><span>iireenees012/ritsi-backend:1.1</span><span>
+    </span><span>image:</span><span> </span><span>iireenees012/ritsi-backend:1.0</span><span>
     </span><span>env_file:</span><span>
       </span><span>-</span><span> </span><span>.env</span><span>
     </span><span>environment:</span><span>
