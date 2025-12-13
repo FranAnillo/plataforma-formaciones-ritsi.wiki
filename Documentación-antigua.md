@@ -1,1 +1,0 @@
-En esta página se recogen documentación antigua del proyecto
