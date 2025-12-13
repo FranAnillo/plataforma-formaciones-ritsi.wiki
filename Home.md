@@ -10,7 +10,7 @@ Para facilitar la consulta, hemos organizado la documentación en varias seccion
 
 *   **[Guía de Inicio Rápido](./Getting-Started)**: Aprende a instalar y ejecutar el proyecto en tu entorno local.
 *   **[Guía de Inicio Rápido en Windows](./Guía-Completa-de-Instalación-en-Windows)**: Aprende a instalar y ejecutar el proyecto en tu entorno local si usas Windows.
-*   **[Guía de Inicio Rápido con Docker](./Guía-de-Inicio-Rápido-con-Docker)**: Para facilitar la puesta en marcha de la aplicación sin tener que instalar muchas cosas en tu entorno local
+*   **[Guía de Inicio Rápido con Docker](./Guía-para-levantar-Docker)**: Para facilitar la puesta en marcha de la aplicación sin tener que instalar muchas cosas en tu entorno local
 *   **[Arquitectura de la Aplicación](./Application-Architecture)**: Descubre las tecnologías y la estructura del proyecto.
 *   **[Características Detalladas](./Features)**: Explora en profundidad todas las funcionalidades de la plataforma.
 *   **[Scripts de Utilidad](./Utility-Scripts)**: Conoce las herramientas de línea de comandos disponibles.
