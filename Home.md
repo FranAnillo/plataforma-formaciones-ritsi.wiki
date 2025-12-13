@@ -20,4 +20,4 @@ Para facilitar la consulta, hemos organizado la documentación en varias seccion
 
 Aquí podemos encontrar un histórico de Documentación:
 
-*   **[Guía de Inicio Rápido con Docker](./Guía-para-levantar-Docker)**: Para facilitar la puesta en marcha de la aplicación sin tener que instalar muchas cosas en tu entorno local
+*   **[Guía de Inicio Rápido con Docker](./Guía-de-Inicio-Rápido-con-Docker)**: Para facilitar la puesta en marcha de la aplicación sin tener que instalar muchas cosas en tu entorno local
